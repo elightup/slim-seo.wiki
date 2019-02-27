@@ -22,6 +22,6 @@ Tag|Description
 `article:section`|Article section: post category (the first one).
 `article:tag`|Article tags: post tags.
 
-See list of available Open Graph tags [here](https://developers.facebook.com/docs/sharing/webmasters).
+See list of available all Open Graph tags supported by Facebook [here](https://developers.facebook.com/docs/sharing/webmasters).
 
 *Please note that if you set your homepage as a static page, then the plugin treats it like a normal page.*
