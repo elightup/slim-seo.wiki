@@ -1,4 +1,4 @@
-All Open Graph tags are generated automatically just like [meta title](https://github.com/elightup/slim-seo/wiki/Meta-Title-Tag) and [meta description](https://github.com/elightup/slim-seo/wiki/Meta-Description-Tag).
+All Open Graph meta tags are generated automatically just like [meta title](https://github.com/elightup/slim-seo/wiki/Meta-Title-Tag) and [meta description](https://github.com/elightup/slim-seo/wiki/Meta-Description-Tag).
 
 Actually, it inherits from these meta tags. The `og:title` is the meta title, `og:description` is the meta description.
 
@@ -21,5 +21,7 @@ Tag|Description
 `og:updated_time`|Article updated time: same as article modified time.
 `article:section`|Article section: post category (the first one).
 `article:tag`|Article tags: post tags.
+
+See list of available Open Graph tags [here](https://developers.facebook.com/docs/sharing/webmasters).
 
 *Please note that if you set your homepage as a static page, then the plugin treats it like a normal page.*
