@@ -22,4 +22,4 @@ Tag|Description
 `article:section`|Article section: post category (the first one).
 `article:tag`|Article tags: post tags.
 
-**Please note that if you set your homepage as a static page, then the plugin treats it like a normal page.**
+*Please note that if you set your homepage as a static page, then the plugin treats it like a normal page.*
